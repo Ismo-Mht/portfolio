@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Formulaire de contact de Ismail.">
+  <title>Contact - Ismail</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+  <header class="entete">
+    <div class="conteneur">
+      <a class="logo" href="index.html"><img src="images/dev-logo.svg" alt="">Ismail</a>
+      <nav class="navigation" aria-label="Menu principal">
+        <a href="index.html">Accueil</a><a href="cv.html">CV</a>
+        <a href="portfolio.html">Portfolio</a><a class="actif contact" href="contact.html">Contact</a>
+        <a href="https://ismo-mht.github.io/skill-shop/">Skill Shop</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteneur" id="contenu">
+    <section class="zone-contact">
+      <div class="contact-texte">
+        <p class="petit-titre">Contact</p>
+        <h1>Parlons de votre projet</h1>
+        <p>Vous pouvez utiliser ce formulaire pour me contacter au sujet d'un stage ou d'un projet.</p>
+        <p><strong>Email :</strong> mahamathassanismail@gmail.com</p>
+      </div>
+
+      <form class="formulaire" action="contact.html#confirmation">
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+        </div>
+        <div class="champ">
+          <label for="courriel">Adresse e-mail</label>
+          <input type="email" id="courriel" name="courriel" placeholder="vous@exemple.fr" required>
+        </div>
+        <div class="champ">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="7" placeholder="Votre message" required></textarea>
+        </div>
+        <button type="submit" class="bouton principal">Envoyer le message</button>
+        <p class="confirmation" id="confirmation" role="status">Envoi simulé : aucun message n’est réellement transmis.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <div><strong>Ismail Mahamat Hassan</strong><p>Étudiant en licence pro web - Charleville-Mézières</p></div>
+      <nav aria-label="Liens du pied de page"><a href="index.html">Accueil</a><a href="cv.html">CV</a><a href="portfolio.html">Portfolio</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
